@@ -22,72 +22,72 @@ Welcome to my GitHub profile! Here you'll find various interactive elements and 
   <tr>
     <td style="border: 1px solid white; padding: 10px;">1</td>
     <td style="border: 1px solid white; padding: 10px;"><img src="https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400" alt="Coin Image" style="width: 50px; height: auto; vertical-align: middle;"> <span style="vertical-align: middle;">Bitcoin (BTC)</span></td>
-    <td style="border: 1px solid white; padding: 10px;">$46,909.00</td>
-    <td style="border: 1px solid white; padding: 10px;">$943,994,001,211.00</td>
-    <td style="border: 1px solid white; padding: 10px;">$18,984,223,388.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$45,006.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$905,727,859,474.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$38,579,376,828.00</td>
   </tr>
   <tr>
     <td style="border: 1px solid white; padding: 10px;">2</td>
-    <td style="border: 1px solid white; padding: 10px;"><img src="https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628" alt="Coin Image" style="width: 50px; height: auto; vertical-align: middle;"> <span style="vertical-align: middle;">Ethereum (ETH)</span></td>
-    <td style="border: 1px solid white; padding: 10px;">$1,464.73</td>
-    <td style="border: 1px solid white; padding: 10px;">$179,138,749,249.00</td>
-    <td style="border: 1px solid white; padding: 10px;">$7,460,613,222.00</td>
+    <td style="border: 1px solid white; padding: 10px;"><img src="https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661" alt="Coin Image" style="width: 50px; height: auto; vertical-align: middle;"> <span style="vertical-align: middle;">Tether (USDT)</span></td>
+    <td style="border: 1px solid white; padding: 10px;">$1.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$171,761,244,698.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$52,718,490,689.00</td>
   </tr>
   <tr>
     <td style="border: 1px solid white; padding: 10px;">3</td>
-    <td style="border: 1px solid white; padding: 10px;"><img src="https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661" alt="Coin Image" style="width: 50px; height: auto; vertical-align: middle;"> <span style="vertical-align: middle;">Tether (USDT)</span></td>
-    <td style="border: 1px solid white; padding: 10px;">$1.00</td>
-    <td style="border: 1px solid white; padding: 10px;">$171,816,269,543.00</td>
-    <td style="border: 1px solid white; padding: 10px;">$28,374,390,062.00</td>
+    <td style="border: 1px solid white; padding: 10px;"><img src="https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628" alt="Coin Image" style="width: 50px; height: auto; vertical-align: middle;"> <span style="vertical-align: middle;">Ethereum (ETH)</span></td>
+    <td style="border: 1px solid white; padding: 10px;">$1,384.62</td>
+    <td style="border: 1px solid white; padding: 10px;">$169,346,624,772.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$11,116,392,453.00</td>
   </tr>
   <tr>
     <td style="border: 1px solid white; padding: 10px;">4</td>
     <td style="border: 1px solid white; padding: 10px;"><img src="https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602" alt="Coin Image" style="width: 50px; height: auto; vertical-align: middle;"> <span style="vertical-align: middle;">USDC (USDC)</span></td>
     <td style="border: 1px solid white; padding: 10px;">$1.00</td>
-    <td style="border: 1px solid white; padding: 10px;">$69,708,566,594.00</td>
-    <td style="border: 1px solid white; padding: 10px;">$6,824,561,495.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$69,564,395,342.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$13,926,438,736.00</td>
   </tr>
   <tr>
     <td style="border: 1px solid white; padding: 10px;">5</td>
     <td style="border: 1px solid white; padding: 10px;"><img src="https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970" alt="Coin Image" style="width: 50px; height: auto; vertical-align: middle;"> <span style="vertical-align: middle;">BNB (BNB)</span></td>
-    <td style="border: 1px solid white; padding: 10px;">$444.56</td>
-    <td style="border: 1px solid white; padding: 10px;">$58,465,425,893.00</td>
-    <td style="border: 1px solid white; padding: 10px;">$396,179,087.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$431.63</td>
+    <td style="border: 1px solid white; padding: 10px;">$56,763,402,151.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$765,164,002.00</td>
   </tr>
   <tr>
     <td style="border: 1px solid white; padding: 10px;">6</td>
     <td style="border: 1px solid white; padding: 10px;"><img src="https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442" alt="Coin Image" style="width: 50px; height: auto; vertical-align: middle;"> <span style="vertical-align: middle;">XRP (XRP)</span></td>
-    <td style="border: 1px solid white; padding: 10px;">$0.78</td>
-    <td style="border: 1px solid white; padding: 10px;">$49,474,740,232.00</td>
-    <td style="border: 1px solid white; padding: 10px;">$780,219,781.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$0.75</td>
+    <td style="border: 1px solid white; padding: 10px;">$47,516,076,509.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$1,588,969,620.00</td>
   </tr>
   <tr>
     <td style="border: 1px solid white; padding: 10px;">7</td>
     <td style="border: 1px solid white; padding: 10px;"><img src="https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756" alt="Coin Image" style="width: 50px; height: auto; vertical-align: middle;"> <span style="vertical-align: middle;">Solana (SOL)</span></td>
-    <td style="border: 1px solid white; padding: 10px;">$57.27</td>
-    <td style="border: 1px solid white; padding: 10px;">$34,039,503,248.00</td>
-    <td style="border: 1px solid white; padding: 10px;">$1,713,855,245.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$55.34</td>
+    <td style="border: 1px solid white; padding: 10px;">$32,955,918,858.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$2,895,227,561.00</td>
   </tr>
   <tr>
     <td style="border: 1px solid white; padding: 10px;">8</td>
     <td style="border: 1px solid white; padding: 10px;"><img src="https://coin-images.coingecko.com/coins/images/68480/large/figure.png?1755863954" alt="Coin Image" style="width: 50px; height: auto; vertical-align: middle;"> <span style="vertical-align: middle;">Figure Heloc (FIGR_HELOC)</span></td>
-    <td style="border: 1px solid white; padding: 10px;">$1.06</td>
-    <td style="border: 1px solid white; padding: 10px;">$29,820,953,303.00</td>
-    <td style="border: 1px solid white; padding: 10px;">$641,256.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$1.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$28,194,443,725.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$350,595,542.00</td>
   </tr>
   <tr>
     <td style="border: 1px solid white; padding: 10px;">9</td>
     <td style="border: 1px solid white; padding: 10px;"><img src="https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311" alt="Coin Image" style="width: 50px; height: auto; vertical-align: middle;"> <span style="vertical-align: middle;">TRON (TRX)</span></td>
     <td style="border: 1px solid white; padding: 10px;">$0.28</td>
-    <td style="border: 1px solid white; padding: 10px;">$26,432,184,102.00</td>
-    <td style="border: 1px solid white; padding: 10px;">$252,999,507.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$26,510,172,223.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$394,467,395.00</td>
   </tr>
   <tr>
     <td style="border: 1px solid white; padding: 10px;">10</td>
     <td style="border: 1px solid white; padding: 10px;"><img src="https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300" alt="Coin Image" style="width: 50px; height: auto; vertical-align: middle;"> <span style="vertical-align: middle;">Hyperliquid (HYPE)</span></td>
-    <td style="border: 1px solid white; padding: 10px;">$61.12</td>
-    <td style="border: 1px solid white; padding: 10px;">$14,519,208,127.00</td>
-    <td style="border: 1px solid white; padding: 10px;">$562,724,381.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$61.52</td>
+    <td style="border: 1px solid white; padding: 10px;">$14,613,574,077.00</td>
+    <td style="border: 1px solid white; padding: 10px;">$936,349,612.00</td>
   </tr>
 </table>
 </div>
